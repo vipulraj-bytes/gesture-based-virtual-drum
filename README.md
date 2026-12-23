@@ -46,10 +46,15 @@ virtual_drum_system/
 
 ## Installation
 
+Prerequisites: Python, Git, a webcam, a microphone for voice commands, and speakers or headphones.
+
+From a terminal:
+
 ```bash
-git clone https://github.com/vipulraj-bytes/mini-project.git
-cd mini-project
-pip install -r requirements.txt
+git clone https://github.com/vipulraj-bytes/gesture-based-virtual-drum.git
+cd "gesture-based-virtual-drum/mini project/virtual_drum_system"
+python -m pip install -r requirements.txt
+python test_system.py
 ```
 
 ## Run the Project
@@ -57,6 +62,8 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+
+Pinch a finger to your thumb to trigger its assigned drum sound. Say "help" to hear the available voice commands. Voice recognition requires internet access.
 
 ## Working
 
